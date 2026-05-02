@@ -1,0 +1,11 @@
+{
+  "name": "ssl-watchman",
+  "version": "1.0.0",
+  "description": "Service that monitors domains and alerts on SSL expiration.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "P1Piyush",
+  "license": "MIT"
+}
